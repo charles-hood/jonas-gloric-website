@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 10: Whispers Remain - Echoes of the Hollow Star</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'hollow-dark': '#1a0f2e',
+                        'hollow-accent': '#2d1b69',
+                        'spire-blue': '#4a90e2',
+                        'furnace-orange': '#ff6b35',
+                        'chorus-green': '#4ade80'
+                    },
+                    fontFamily: {
+                        'serif': ['Georgia', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-hollow-dark text-gray-100 font-serif">
+    <!-- Navigation -->
+    <nav class="bg-hollow-accent shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-xl font-bold text-chorus-green">Echoes of the Hollow Star</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-chorus-green transition-colors">Home</a>
+                    <a href="author.html" class="text-gray-300 hover:text-chorus-green transition-colors">Author</a>
+                    <div class="relative group">
+                        <button class="text-gray-300 hover:text-chorus-green transition-colors flex items-center">
+                            Chapters
+                            <svg class="ml-1 h-4 w-4" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                        <div class="absolute right-0 mt-2 w-64 bg-hollow-accent rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <div class="py-1">
+                                <a href="chapter1.html" class="block px-4 py-2 text-sm text-gray-300 hover:bg-hollow-dark">Chapter 1: Tourist in Hell</a>
+<a href="chapter2.html" class="block px-4 py-2 text-sm text-gray-300 hover:bg-hollow-dark">Chapter 2: The Underground Sermon</a>
+<div class="block px-4 py-2 text-sm text-gray-500 cursor-not-allowed">Chapter 3: Birth of a Prophet <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-4 py-2 text-sm text-gray-500 cursor-not-allowed">Chapter 4: The Synthetic Saint <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-4 py-2 text-sm text-gray-500 cursor-not-allowed">Chapter 5: Flight to the Fringe <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-4 py-2 text-sm text-gray-500 cursor-not-allowed">Chapter 6: The Memory Wars <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-4 py-2 text-sm text-gray-500 cursor-not-allowed">Chapter 7: The Loyal Blade Wavers <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-4 py-2 text-sm text-gray-500 cursor-not-allowed">Chapter 8: Into the Neuroforge <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-4 py-2 text-sm text-gray-500 cursor-not-allowed">Chapter 9: Fragmentation <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-4 py-2 text-sm text-gray-500 cursor-not-allowed">Chapter 10: Whispers Remain <span class="text-xs">(Coming Soon)</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button text-gray-300 hover:text-chorus-green">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="mobile-menu hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 bg-hollow-accent">
+                <a href="index.html" class="block px-3 py-2 text-gray-300 hover:text-chorus-green">Home</a>
+                <a href="author.html" class="block px-3 py-2 text-gray-300 hover:text-chorus-green">Author</a>
+                <div class="px-3 py-2 text-gray-400 text-sm font-medium">Chapters:</div>
+                <a href="chapter1.html" class="block px-6 py-1 text-sm text-gray-300 hover:text-chorus-green">1: Tourist in Hell</a>
+<a href="chapter2.html" class="block px-6 py-1 text-sm text-gray-300 hover:text-chorus-green">2: The Underground Sermon</a>
+<div class="block px-6 py-1 text-sm text-gray-500">3: Birth of a Prophet <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-6 py-1 text-sm text-gray-500">4: The Synthetic Saint <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-6 py-1 text-sm text-gray-500">5: Flight to the Fringe <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-6 py-1 text-sm text-gray-500">6: The Memory Wars <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-6 py-1 text-sm text-gray-500">7: The Loyal Blade Wavers <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-6 py-1 text-sm text-gray-500">8: Into the Neuroforge <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-6 py-1 text-sm text-gray-500">9: Fragmentation <span class="text-xs">(Coming Soon)</span></div>
+<div class="block px-6 py-1 text-sm text-gray-500">10: Whispers Remain <span class="text-xs">(Coming Soon)</span></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Chapter Content -->
+    <main class="py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">            
+            <article class="prose prose-lg prose-invert mx-auto">
+                
+                
+                
+    <h1 class="text-4xl font-bold mb-8 text-chorus-green">Chapter 10: Whispers Remain</h1>
+    
+    <div class="bg-hollow-accent bg-opacity-50 p-8 rounded-lg text-center my-12">
+        <div class="mb-6">
+            <svg class="mx-auto h-16 w-16 text-gray-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+            </svg>
+        </div>
+        <h2 class="text-2xl font-semibold text-gray-300 mb-4">Chapter Coming Soon</h2>
+        <p class="text-gray-400 leading-relaxed max-w-2xl mx-auto">
+            This chapter will be available soon as part of the serial release of <em>Echoes of the Hollow Star</em>. 
+            Check back for updates as new chapters become available.
+        </p>
+        <div class="mt-6">
+            <a href="index.html" class="inline-flex items-center px-6 py-3 bg-spire-blue text-white rounded-lg hover:bg-blue-600 transition-colors">
+                Return to Available Chapters
+            </a>
+        </div>
+    </div>
+    
+            </article>
+            <div class="flex justify-between mt-12"><div></div><div></div></div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-hollow-accent py-12 px-4 sm:px-6 lg:px-8 mt-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gray-400 mb-4">
+                <em>Echoes of the Hollow Star</em> &copy; 2025 Jonas Gloric
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
