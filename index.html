@@ -60,6 +60,13 @@ h1 { font: 500 clamp(2.6rem, 5.4vw, 4.4rem)/1.02 "Newsreader", Georgia, serif; l
 .listen h2 { font: 500 1.6rem/1.15 "Newsreader", Georgia, serif; letter-spacing: -0.02em; margin: 0 0 0.6rem; }
 .listen p { margin: 0 0 1.25rem; color: var(--muted); font-size: 1.05rem; line-height: 1.55; }
 .listen audio { width: 100%; height: 44px; display: block; color-scheme: dark; }
+.listen .video { position: relative; display: block; aspect-ratio: 16 / 9; margin: 0 0 1.5rem; background: var(--bg); border: 1px solid var(--rule); overflow: hidden; }
+.listen .video img, .listen .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+.listen .video .play { position: absolute; left: 1.25rem; bottom: 1.25rem; width: 3.75rem; height: 3.75rem; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; transition: transform 0.2s ease; }
+.listen .video .play::after { content: ""; margin-left: 0.3rem; border-style: solid; border-width: 0.65rem 0 0.65rem 1.05rem; border-color: transparent transparent transparent var(--ink); }
+.listen .video:hover .play, .listen .video:focus-visible .play { transform: scale(1.06); }
+.listen .video:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .listen .video .play { transition: none; } }
 .story { border-top: 1px solid var(--rule); padding: 5rem 1.5rem 4rem; }
 .story .col { max-width: 34rem; margin: 0 auto; }
 .story h2 { font: 500 2rem/1.1 "Newsreader", Georgia, serif; letter-spacing: -0.02em; margin: 0 0 0.4rem; text-align: center; }
@@ -122,11 +129,30 @@ footer { border-top: 1px solid var(--rule); padding: 2.5rem 1.5rem; text-align: 
   <div class="col">
     <h2 id="listen-h">Listen to the march</h2>
     <p><em>The Sovereign Ascendant</em>, the orchestral march this story was written for. 4 minutes 8 seconds.</p>
+    <a class="video" id="march-video" href="https://youtu.be/uulu9VL59fo" aria-label="Watch the march as a video (plays here, from YouTube)">
+      <img src="sovereign-ascendant-march-video.jpg" alt="A man in a black cloak climbs a red stair between two lines of guards" width="1280" height="720" loading="lazy">
+      <span class="play" aria-hidden="true"></span>
+    </a>
+    <p>Or play the music alone while you read:</p>
     <audio controls preload="none" src="the-sovereign-ascendant-march.mp3">
       <a href="the-sovereign-ascendant-march.mp3">Download the march (MP3)</a>
     </audio>
   </div>
 </section>
+<script>
+document.getElementById("march-video").addEventListener("click", function (e) {
+  e.preventDefault();
+  var f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/uulu9VL59fo?autoplay=1&rel=0";
+  f.title = "The Sovereign Ascendant: the march";
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen = true;
+  var box = document.createElement("div");
+  box.className = "video";
+  box.appendChild(f);
+  this.replaceWith(box);
+});
+</script>
 <article class="story" id="story">
   <div class="col">
     <h2>The Sovereign Ascendant</h2>
