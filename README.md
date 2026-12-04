@@ -19,3 +19,15 @@ Hosted on DigitalOcean VPS at /var/www/jonas-gloric/
 git push origin main
 ssh -i ~/.ssh/reverse-proxy-key root@167.71.24.36 'cd /var/www/jonas-gloric && git pull'
 ```
+
+## Landing page (since 2026-12-03)
+`index.html` is the landing page for the short story *The Sovereign Ascendant*. It is generated, so do not edit it by hand:
+
+```bash
+"/Users/charles/Projects/writing/The Sovereign Ascendant/web/build_web.sh" excerpt   # opening scene plus "coming soon" (what is live)
+"/Users/charles/Projects/writing/The Sovereign Ascendant/web/build_web.sh"           # full story
+```
+
+The page shell is `web/page_head.html` and `web/page_tail.html` in that folder; the story text comes from `The_Sovereign_Ascendant.md`. When the Kindle edition is posted, replace the "coming soon" line in `build_web.sh` with the Amazon link and rebuild.
+
+The old home page for *Echoes of the Hollow Star* is now `echoes-of-the-hollow-star.html`. `generate_chapters.py`, `generate_serial.py` and `index_template.html` date from the Echoes serial and would overwrite `index.html` with the old Echoes home page if run.
