@@ -33,3 +33,5 @@ The page shell is `web/page_head.html` and `web/page_tail.html` in that folder; 
 The old home page for *Echoes of the Hollow Star* is now `echoes-of-the-hollow-star.html`. `generate_chapters.py`, `generate_serial.py` and `index_template.html` date from the Echoes serial and would overwrite `index.html` with the old Echoes home page if run.
 
 The free reader edition (`the-sovereign-ascendant.epub` and `.pdf`, linked under the story) is built by `ARC/build_reader.sh` in the same writing folder, into its `Reader Edition/` folder; copy the two files here after a rebuild.
+
+The landing page's "Hear the story" section plays the audiobook from YouTube on click (nothing loads from YouTube before that). The video id is in `web/page_head.html` in the writing folder, on the `data-yt` attribute. The march section below it is the MP3 player only.
