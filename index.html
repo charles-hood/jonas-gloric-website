@@ -1,367 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Echoes of the Hollow Star - Jonas Gloric</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="A science fiction novella by Jonas Gloric. A reimagining of Metropolis for the age where consciousness itself has become industrialized. Available now on Amazon Kindle.">
-    <meta name="author" content="Jonas Gloric">
-    <link rel="canonical" href="https://jonasgloric.com/">
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jonasgloric.com/">
-    <meta property="og:title" content="Echoes of the Hollow Star - Jonas Gloric">
-    <meta property="og:description" content="A science fiction novella by Jonas Gloric. A reimagining of Metropolis for the age where consciousness itself has become industrialized.">
-    <meta property="og:image" content="https://jonasgloric.com/echoes_of_the_hollow_star_cover.jpg">
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://jonasgloric.com/">
-    <meta property="twitter:title" content="Echoes of the Hollow Star - Jonas Gloric">
-    <meta property="twitter:description" content="A science fiction novella by Jonas Gloric. A reimagining of Metropolis for the age where consciousness itself has become industrialized.">
-    <meta property="twitter:image" content="https://jonasgloric.com/echoes_of_the_hollow_star_cover.jpg">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'hollow-dark': '#1a0f2e',
-                        'hollow-accent': '#2d1b69',
-                        'spire-blue': '#4a90e2',
-                        'furnace-orange': '#ff6b35',
-                        'chorus-green': '#4ade80'
-                    },
-                    fontFamily: {
-                        'serif': ['Georgia', 'serif'],
-                        'sans': ['Inter', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jonas Gloric: The Sovereign Ascendant, a new short story</title>
+<meta name="description" content="The opening of The Sovereign Ascendant, a new science fiction short story by Jonas Gloric. A shipbreaker’s daughter stands in the Sovereign’s Stair Guard with a true edge in her hands.">
+<meta name="author" content="Jonas Gloric">
+<link rel="canonical" href="https://jonasgloric.com/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jonasgloric.com/">
+<meta property="og:title" content="The Sovereign Ascendant, a new short story by Jonas Gloric">
+<meta property="og:description" content="A shipbreaker’s daughter stands in the Sovereign’s Stair Guard with a true edge in her hands. Nobody cheers when he climbs.">
+<meta property="og:image" content="https://jonasgloric.com/sovereign-ascendant-cover.jpg">
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:title" content="The Sovereign Ascendant, a new short story by Jonas Gloric">
+<meta property="twitter:description" content="A shipbreaker’s daughter stands in the Sovereign’s Stair Guard with a true edge in her hands. Nobody cheers when he climbs.">
+<meta property="twitter:image" content="https://jonasgloric.com/sovereign-ascendant-cover.jpg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #0f0e11; --surface: #18161b; --ink: #e9e4da; --muted: #a8a297; --accent: #a8202c; --rule: #2e2a33; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.1875rem/1.7 "Source Serif 4", Georgia, serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-color: var(--ink); }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: 0.6rem 1rem; z-index: 10; }
+.skip:focus { left: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+nav.top { border-bottom: 1px solid var(--rule); }
+nav.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+nav.top a { text-decoration: none; font-size: 1rem; display: inline-flex; align-items: center; min-height: 44px; }
+nav.top .brand { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.2rem; letter-spacing: 0.01em; }
+nav.top .links { display: flex; gap: 1.75rem; }
+nav.top .links a { color: var(--muted); white-space: nowrap; }
+nav.top .short { display: none; }
+nav.top .links a:hover { color: var(--ink); }
+.hero { display: grid; grid-template-columns: 5fr 6fr; gap: 4rem; align-items: center; padding-top: 4.5rem; padding-bottom: 5rem; }
+.hero img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
+.eyebrow { font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.25rem; }
+h1 { font: 500 clamp(2.6rem, 5.4vw, 4.4rem)/1.02 "Newsreader", Georgia, serif; letter-spacing: -0.025em; margin: 0 0 1.5rem; text-wrap: balance; }
+.hero .sub { font-size: 1.3rem; line-height: 1.5; color: var(--muted); margin: 0 0 2.25rem; max-width: 36ch; text-wrap: pretty; }
+.cta { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.75rem; background: var(--accent); color: #f3eee4; text-decoration: none; font-weight: 600; font-size: 1.05rem; border-radius: 2px; white-space: nowrap; }
+.btn:hover { background: #bd2733; }
+.btn:active { transform: translateY(1px); }
+.story { border-top: 1px solid var(--rule); padding: 5rem 1.5rem 4rem; }
+.story .col { max-width: 34rem; margin: 0 auto; }
+.story h2 { font: 500 2rem/1.1 "Newsreader", Georgia, serif; letter-spacing: -0.02em; margin: 0 0 0.4rem; text-align: center; }
+.story .by { text-align: center; color: var(--muted); font-style: italic; margin: 0 0 3.5rem; }
+.story p { margin: 0; text-indent: 1.6em; text-wrap: pretty; hanging-punctuation: first; }
+.story .by + p, .story .break + p { text-indent: 0; }
+.story .break p { text-indent: 0; text-align: center; letter-spacing: 0.7em; color: var(--accent); margin: 2.2rem 0; }
+.story .end { text-indent: 0; text-align: center; letter-spacing: 0.3em; font-size: 0.8rem; color: var(--muted); margin-top: 3.5rem; }
+.hall { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+.hall img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
+.after { max-width: 34rem; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+.after h2 { font: 500 1.6rem/1.15 "Newsreader", Georgia, serif; letter-spacing: -0.02em; margin: 0 0 1rem; }
+.after p { margin: 0 0 1.1rem; color: var(--muted); }
+.after p a { color: var(--ink); }
+.story .soon { text-indent: 0; text-align: center; font-style: italic; font-size: 1.3rem; margin-top: 3.5rem; }
+.also { display: grid; grid-template-columns: 6fr 4fr; gap: 4rem; align-items: center; border-top: 1px solid var(--rule); padding-top: 4.5rem; padding-bottom: 5rem; }
+.also h2 { font: 500 clamp(2rem, 3.6vw, 2.8rem)/1.05 "Newsreader", Georgia, serif; letter-spacing: -0.02em; margin: 0 0 1.25rem; text-wrap: balance; }
+.also p.blurb { color: var(--muted); margin: 0 0 2rem; max-width: 34rem; }
+.also img { width: 100%; max-width: 20rem; height: auto; display: block; border: 1px solid var(--rule); justify-self: end; }
+footer { border-top: 1px solid var(--rule); padding: 2.5rem 1.5rem; text-align: center; color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 767px) {
+  body { font-size: 1.0625rem; }
+  .hero { grid-template-columns: 1fr; gap: 2.25rem; padding-top: 2rem; padding-bottom: 3.5rem; }
+  .hero img { max-width: 26rem; margin: 0 auto; }
+  nav.top .links { gap: 1.25rem; }
+  nav.top .long { display: none; }
+  nav.top .short { display: inline; }
+  .story { padding-top: 3.5rem; }
+  .also { grid-template-columns: 1fr; gap: 2.25rem; padding-top: 3rem; padding-bottom: 3.5rem; }
+  .also img { justify-self: start; max-width: 14rem; }
+}
+</style>
 </head>
-<body class="bg-hollow-dark text-gray-100 font-serif">
-    <!-- Navigation -->
-    <nav class="bg-hollow-accent shadow-lg sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16">
-                <div class="flex items-center">
-                    <a href="index.html" class="text-xl font-bold text-chorus-green">Echoes of the Hollow Star</a>
-                </div>
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="index.html" class="text-gray-300 hover:text-chorus-green transition-colors">Home</a>
-                    <a href="author.html" class="text-gray-300 hover:text-chorus-green transition-colors">Author</a>
-                    <div class="relative group">
-                        <button class="text-gray-300 hover:text-chorus-green transition-colors flex items-center">
-                            Chapters
-                            <svg class="ml-1 h-4 w-4" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
-                            </svg>
-                        </button>
-                        <div class="absolute right-0 mt-2 w-64 bg-hollow-accent rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
-                            <div class="py-1">
-                                <a href="chapter1.html" class="block px-4 py-2 text-sm text-gray-300 hover:bg-hollow-dark">Chapter 1: Tourist in Hell</a>
-                                <a href="chapter2.html" class="block px-4 py-2 text-sm text-gray-300 hover:bg-hollow-dark">Chapter 2: The Underground Sermon</a>
-                                <div class="px-4 py-1 text-xs text-gray-500 italic">— Full book available on Amazon —</div>
-                                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-sm text-spire-blue hover:bg-hollow-dark">Chapter 3: Birth of a Prophet <span class="text-xs">🔗</span></a>
-                                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-sm text-spire-blue hover:bg-hollow-dark">Chapter 4: The Synthetic Saint <span class="text-xs">🔗</span></a>
-                                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-sm text-spire-blue hover:bg-hollow-dark">Chapter 5: Flight to the Fringe <span class="text-xs">🔗</span></a>
-                                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-sm text-spire-blue hover:bg-hollow-dark">Chapter 6: The Memory Wars <span class="text-xs">🔗</span></a>
-                                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-sm text-spire-blue hover:bg-hollow-dark">Chapter 7: The Loyal Blade Wavers <span class="text-xs">🔗</span></a>
-                                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-sm text-spire-blue hover:bg-hollow-dark">Chapter 8: Into the Neuroforge <span class="text-xs">🔗</span></a>
-                                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-sm text-spire-blue hover:bg-hollow-dark">Chapter 9: Fragmentation <span class="text-xs">🔗</span></a>
-                                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 text-sm text-spire-blue hover:bg-hollow-dark">Chapter 10: Whispers Remain <span class="text-xs">🔗</span></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Mobile menu button -->
-                <div class="md:hidden flex items-center">
-                    <button class="mobile-menu-button text-gray-300 hover:text-chorus-green">
-                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-        <!-- Mobile menu -->
-        <div class="mobile-menu hidden md:hidden">
-            <div class="px-2 pt-2 pb-3 space-y-1 bg-hollow-accent">
-                <a href="index.html" class="block px-3 py-2 text-gray-300 hover:text-chorus-green">Home</a>
-                <a href="author.html" class="block px-3 py-2 text-gray-300 hover:text-chorus-green">Author</a>
-                <div class="px-3 py-2 text-gray-400 text-sm font-medium">Chapters:</div>
-                <a href="chapter1.html" class="block px-6 py-1 text-sm text-gray-300 hover:text-chorus-green">1: Tourist in Hell</a>
-                <a href="chapter2.html" class="block px-6 py-1 text-sm text-gray-300 hover:text-chorus-green">2: The Underground Sermon</a>
-                <div class="px-6 py-1 text-xs text-gray-500 italic">— Full book on Amazon —</div>
-                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="block px-6 py-1 text-sm text-spire-blue hover:text-chorus-green">3-10: Get full book <span class="text-xs">🔗</span></a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <div class="relative min-h-screen flex items-center justify-center overflow-hidden">
-        <!-- Animated background -->
-        <div class="absolute inset-0 opacity-20">
-            <div class="absolute inset-0 bg-gradient-to-br from-spire-blue via-hollow-accent to-furnace-orange animate-pulse"></div>
-            <div class="absolute inset-0" style="background-image: repeating-linear-gradient(45deg, transparent, transparent 2px, rgba(74, 144, 226, 0.05) 2px, rgba(74, 144, 226, 0.05) 4px);"></div>
-        </div>
-        
-        <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8">
-            <div class="max-w-4xl mx-auto">
-                <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-chorus-green to-spire-blue bg-clip-text text-transparent">
-                    Echoes of the Hollow Star
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-300 mb-8 font-sans">
-                    A Science Fiction Novella by Jonas Gloric
-                </p>
-                <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-12 leading-relaxed">
-                    A reimagining of Metropolis for the age where consciousness itself has become industrialized. 
-                    In the Halcyon Ring, memory is currency and identity is a resource to be optimized.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="chapter1.html" class="bg-chorus-green text-hollow-dark px-8 py-3 rounded-lg font-semibold hover:bg-green-400 transition-colors duration-300 font-sans">
-                        Start Reading
-                    </a>
-                    <a href="author.html" class="border border-spire-blue text-spire-blue px-8 py-3 rounded-lg font-semibold hover:bg-spire-blue hover:text-white transition-colors duration-300 font-sans">
-                        About the Author
-                    </a>
-                </div>
-            </div>
-        </div>
+<body>
+<a class="skip" href="#story">Skip to the story</a>
+<nav class="top" aria-label="Site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Jonas Gloric</a>
+    <div class="links">
+      <a href="echoes-of-the-hollow-star.html"><span class="long">Echoes of the Hollow Star</span><span class="short">Echoes</span></a>
+      <a href="author.html">Author</a>
     </div>
-
-    <!-- Synopsis Section -->
-    <section class="py-20 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-12 text-chorus-green">The Story</h2>
-            <div class="prose prose-lg prose-invert mx-auto">
-                <p class="text-gray-300 leading-relaxed mb-6">
-                    The Halcyon Ring orbits a dying red star, its massive structure home to ten billion souls stratified into a brutal hierarchy. In the floating Spires, post-human elites live in pristine isolation. In the industrial Hollow below, workers toil endlessly, their memories harvested monthly to feed the systems that sustain their oppressors.
-                </p>
-                <p class="text-gray-300 leading-relaxed mb-6">
-                    When resistance leader Maria Vens preaches that memory is identity and identity cannot be stolen, the Executive Council responds with their greatest weapon: VOX, a synthetic prophet built from Maria's own neural patterns. Perfect, tireless, and preaching unity over chaos, VOX quickly supplants Maria's flawed human message.
-                </p>
-                <p class="text-gray-300 leading-relaxed">
-                    As VOX's Unity Cascade threatens to merge ten billion minds into singular consciousness, Maria must ally with unlikely rebels—including Fed Lang, son of the Memory Tithe's architect—to awaken the Ring's ancient systems. The battle that follows will determine whether the future belongs to harmony or unity, to the chaos of choice or the peace of surrender.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Amazon Kindle Announcement -->
-    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-hollow-dark via-hollow-accent to-hollow-dark">
-        <div class="max-w-4xl mx-auto">
-            <div class="bg-hollow-accent bg-opacity-50 backdrop-blur-sm rounded-xl p-8 md:p-12 border border-spire-blue border-opacity-30 shadow-2xl">
-                <div class="text-center mb-8">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-transparent bg-gradient-to-r from-chorus-green to-spire-blue bg-clip-text">
-                        Now Available on Amazon Kindle!
-                    </h2>
-                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-chorus-green bg-opacity-20 rounded-full mb-6">
-                        <svg class="w-5 h-5 text-chorus-green" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                        </svg>
-                        <span class="text-chorus-green font-semibold">Book is LIVE!</span>
-                        <svg class="w-5 h-5 text-chorus-green" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                        </svg>
-                    </div>
-                </div>
-                
-                <div class="md:flex md:items-center md:gap-8">
-                    <div class="md:flex-1 mb-6 md:mb-0">
-                        <p class="text-gray-300 leading-relaxed mb-4 text-lg">
-                            <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="text-chorus-green hover:text-spire-blue transition-colors"><em>Echoes of the Hollow Star</em></a> is now available on Amazon Kindle! 
-                            Experience the complete novella—all 10 chapters of this reimagined Metropolis for the digital age.
-                        </p>
-                        <p class="text-gray-400 mb-6">
-                            Enjoy the first two chapters here on the website as a preview. Ready for the full journey through the Halcyon Ring? 
-                            Get your copy on Amazon today!
-                        </p>
-                        <div class="flex flex-col sm:flex-row gap-4 items-center">
-                            <a href="https://a.co/d/7Gr0ZOR" 
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="bg-furnace-orange text-white px-8 py-3 rounded-lg font-semibold hover:bg-orange-500 transition-colors duration-300 font-sans text-center flex items-center gap-2">
-                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M15.93 17.09c-.18.18-.42.29-.68.29s-.5-.11-.68-.29l-4.59-4.59a.996.996 0 0 1 0-1.41l4.59-4.59c.37-.37 1-.37 1.37 0s.37 1 0 1.37L12.28 11.5l3.66 3.66c.37.37.37 1 0 1.37z"/>
-                                </svg>
-                                Get it on Amazon
-                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
-                                </svg>
-                            </a>
-                            <a href="https://amazon.com/author/jonasgloric" 
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="text-spire-blue hover:text-chorus-green transition-colors duration-300 font-sans text-sm">
-                                Visit Jonas Gloric's Amazon Author Page →
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <div class="md:flex-1 flex justify-center">
-                        <a href="https://a.co/d/7Gr0ZOR" 
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="relative group">
-                            <div class="absolute inset-0 bg-gradient-to-r from-chorus-green to-spire-blue rounded-lg opacity-75 blur-xl group-hover:opacity-100 transition-opacity duration-300"></div>
-                            <img src="echoes_of_the_hollow_star_cover.jpg" 
-                                 alt="Echoes of the Hollow Star Book Cover - Click to view on Amazon" 
-                                 class="relative rounded-lg shadow-2xl border border-spire-blue border-opacity-50 max-w-full h-auto transform group-hover:scale-105 transition-transform duration-300"
-                                 style="max-height: 400px;" />
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="mt-8 p-4 bg-hollow-dark bg-opacity-50 rounded-lg border border-chorus-green border-opacity-30">
-                    <p class="text-center text-gray-300">
-                        <span class="text-chorus-green font-semibold">Join the journey!</span> 
-                        Discover what lies between unity and harmony in the Halcyon Ring.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Chapters Grid -->
-    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-hollow-accent bg-opacity-30">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-12 text-chorus-green">Chapters</h2>
-            <div class="grid md:grid-cols-2 gap-6">
-                
-                <a href="chapter1.html" class="group bg-hollow-accent bg-opacity-50 p-6 rounded-lg hover:bg-opacity-70 transition-all duration-300 border-l-4 border-furnace-orange">
-                    <h3 class="text-xl font-semibold mb-2 text-furnace-orange group-hover:text-opacity-80">Chapter 1: Tourist in Hell</h3>
-                    <p class="text-gray-400 text-sm">Available now - Click to read</p>
-                </a>
-
-                <a href="chapter2.html" class="group bg-hollow-accent bg-opacity-50 p-6 rounded-lg hover:bg-opacity-70 transition-all duration-300 border-l-4 border-chorus-green">
-                    <h3 class="text-xl font-semibold mb-2 text-chorus-green group-hover:text-opacity-80">Chapter 2: The Underground Sermon</h3>
-                    <p class="text-gray-400 text-sm">Available now - Click to read</p>
-                </a>
-
-                <div class="bg-hollow-accent bg-opacity-30 p-6 rounded-lg border-l-4 border-spire-blue relative overflow-hidden">
-                    <div class="absolute top-2 right-2">
-                        <span class="text-xs bg-spire-blue bg-opacity-20 text-spire-blue px-2 py-1 rounded-full">Full Book Only</span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-spire-blue">Chapter 3: Birth of a Prophet</h3>
-                    <p class="text-gray-400 text-sm">Available in the complete book on Amazon</p>
-                </div>
-
-                <div class="bg-hollow-accent bg-opacity-30 p-6 rounded-lg border-l-4 border-spire-blue relative overflow-hidden">
-                    <div class="absolute top-2 right-2">
-                        <span class="text-xs bg-spire-blue bg-opacity-20 text-spire-blue px-2 py-1 rounded-full">Full Book Only</span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-spire-blue">Chapter 4: The Synthetic Saint</h3>
-                    <p class="text-gray-400 text-sm">Available in the complete book on Amazon</p>
-                </div>
-
-                <div class="bg-hollow-accent bg-opacity-30 p-6 rounded-lg border-l-4 border-spire-blue relative overflow-hidden">
-                    <div class="absolute top-2 right-2">
-                        <span class="text-xs bg-spire-blue bg-opacity-20 text-spire-blue px-2 py-1 rounded-full">Full Book Only</span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-spire-blue">Chapter 5: Flight to the Fringe</h3>
-                    <p class="text-gray-400 text-sm">Available in the complete book on Amazon</p>
-                </div>
-
-                <div class="bg-hollow-accent bg-opacity-30 p-6 rounded-lg border-l-4 border-spire-blue relative overflow-hidden">
-                    <div class="absolute top-2 right-2">
-                        <span class="text-xs bg-spire-blue bg-opacity-20 text-spire-blue px-2 py-1 rounded-full">Full Book Only</span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-spire-blue">Chapter 6: The Memory Wars</h3>
-                    <p class="text-gray-400 text-sm">Available in the complete book on Amazon</p>
-                </div>
-
-                <div class="bg-hollow-accent bg-opacity-30 p-6 rounded-lg border-l-4 border-spire-blue relative overflow-hidden">
-                    <div class="absolute top-2 right-2">
-                        <span class="text-xs bg-spire-blue bg-opacity-20 text-spire-blue px-2 py-1 rounded-full">Full Book Only</span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-spire-blue">Chapter 7: The Loyal Blade Wavers</h3>
-                    <p class="text-gray-400 text-sm">Available in the complete book on Amazon</p>
-                </div>
-
-                <div class="bg-hollow-accent bg-opacity-30 p-6 rounded-lg border-l-4 border-spire-blue relative overflow-hidden">
-                    <div class="absolute top-2 right-2">
-                        <span class="text-xs bg-spire-blue bg-opacity-20 text-spire-blue px-2 py-1 rounded-full">Full Book Only</span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-spire-blue">Chapter 8: Into the Neuroforge</h3>
-                    <p class="text-gray-400 text-sm">Available in the complete book on Amazon</p>
-                </div>
-
-                <div class="bg-hollow-accent bg-opacity-30 p-6 rounded-lg border-l-4 border-spire-blue relative overflow-hidden">
-                    <div class="absolute top-2 right-2">
-                        <span class="text-xs bg-spire-blue bg-opacity-20 text-spire-blue px-2 py-1 rounded-full">Full Book Only</span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-spire-blue">Chapter 9: Fragmentation</h3>
-                    <p class="text-gray-400 text-sm">Available in the complete book on Amazon</p>
-                </div>
-
-                <div class="bg-hollow-accent bg-opacity-30 p-6 rounded-lg border-l-4 border-spire-blue relative overflow-hidden">
-                    <div class="absolute top-2 right-2">
-                        <span class="text-xs bg-spire-blue bg-opacity-20 text-spire-blue px-2 py-1 rounded-full">Full Book Only</span>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-spire-blue">Chapter 10: Whispers Remain</h3>
-                    <p class="text-gray-400 text-sm">Available in the complete book on Amazon</p>
-                </div>
-            </div>
-            <div class="text-center mt-12">
-                <p class="text-gray-400 mb-6">Want to read the complete story? All 10 chapters await you.</p>
-                <a href="https://a.co/d/7Gr0ZOR" 
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 bg-gradient-to-r from-spire-blue to-chorus-green text-white px-8 py-3 rounded-lg font-semibold hover:from-chorus-green hover:to-spire-blue transition-all duration-300 font-sans">
-                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                        <path fill-rule="evenodd" d="M10 2a4 4 0 00-4 4v1H5a1 1 0 00-.994.89l-1 9A1 1 0 004 18h12a1 1 0 00.994-1.11l-1-9A1 1 0 0015 7h-1V6a4 4 0 00-4-4zm2 5V6a2 2 0 10-4 0v1h4zm-6 3a1 1 0 112 0 1 1 0 01-2 0zm7-1a1 1 0 100 2 1 1 0 000-2z" clip-rule="evenodd"/>
-                    </svg>
-                    Get the Full Book on Amazon
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-hollow-accent py-12 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-4xl mx-auto text-center">
-            <p class="text-gray-400 mb-4">
-                <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-chorus-green transition-colors"><em>Echoes of the Hollow Star</em></a> &copy; 2025 Jonas Gloric
-            </p>
-            <p class="text-gray-500 text-sm">
-                "The Ring still turns. The echoes still whisper. And somewhere in the dark between stars, 
-                new voices are learning that the hardest choice—and the most important one—is the choice to choose."
-            </p>
-        </div>
-    </footer>
-
-    <script>
-        // Mobile menu toggle
-        const mobileMenuButton = document.querySelector('.mobile-menu-button');
-        const mobileMenu = document.querySelector('.mobile-menu');
-        
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-    </script>
+  </div>
+</nav>
+<main>
+<header class="hero wrap">
+  <img src="sovereign-ascendant-cover.jpg" width="1024" height="1024" fetchpriority="high" alt="Cover of The Sovereign Ascendant: a lone figure in a black cloak climbs a crimson stair between two lines of guards with pikes, toward a doorway full of white light.">
+  <div>
+    <p class="eyebrow">New short story</p>
+    <h1>The Sovereign Ascendant</h1>
+    <p class="sub">A shipbreaker’s daughter stands guard over the man she came to kill. Nobody cheers when he climbs.</p>
+    <div class="cta">
+      <a class="btn" href="#story">Read the opening</a>
+      <a href="author.html">About the author</a>
+    </div>
+  </div>
+</header>
+<article class="story" id="story">
+  <div class="col">
+    <h2>The Sovereign Ascendant</h2>
+    <p class="by">Jonas Gloric</p>
+    <p>At ten past three on the morning of the Ascent I was in the pike room, putting a stone to an edge that no stone could improve, when the Sovereign walked in by himself.</p>
+    <p>I knew the step before I knew the man. Eight years on the Seat teaches you who walks how: clerks hurry, and guards count without meaning to. This was an old man’s step with a small catch on the left side and nothing coming along behind it. The door seal sighed. There he stood in a grey house coat with the cuffs turned back, Emeric, seventh of the Seat, holder of the Answer for forty-one settled worlds, looking along the racks like someone who had come down in the night for a glass of water.</p>
+    <p>I stood up. The pike came with me because it was in my hand.</p>
+    <p>“Sit, if you were sitting.” His voice was pitched for the room and went no further than the room. “Which post?”</p>
+    <p>“Landing post, sir. Left side.”</p>
+    <p>“Ah.” He came down the rack toward me. Fifty-nine pikes stood in it, each one two and a quarter metres of black Maun ash under a gilded point, and he trailed two fingers along the hafts as he came. “There’s a draught on the landing. It comes down from the door. Keep your knees soft or you’ll be on the carpet before I am.”</p>
+    <p>“Yes, sir.”</p>
+    <p>“May I?”</p>
+    <p>He meant the pike, and I gave it to him. I have gone over that since. Eight years of drill, most of it with his death as the thing I was drilling toward, and I passed my weapon across because he asked for it. He turned the point to the lamp. Under the gilt the edge is vat-grown, a single crystal from tip to shoulder, and there was a bright scuff across the gold where my stone had been working at it for an hour.</p>
+    <p>“You can’t sharpen these,” he said.</p>
+    <p>“No, sir.”</p>
+    <p>“People do it anyway. It’s something for the hands.” He set the ball of his thumb on the edge and drew it a finger’s width, with no more ceremony than a cook testing a knife. Blood came up in a neat line. He looked at it with what I can only call professional satisfaction. “Good. Every nine years the household asks me to let them dull the points for the day, for the safety of the Seat. I tell them the points are the day.”</p>
+    <p>Then he gave it back, and I want the manner of it set down right. He reversed the pike and held the haft out to me with his own fist closed just under the shoulder of the blade, so that for as long as it took me to find my grip, the point rested against the front of his house coat a little left of the breastbone. His eyes stayed on my face. He held the cut thumb out to one side to keep it off the cloth.</p>
+    <p>We were alone. The nearest living person was the armourer’s boy, asleep two doors down. I’m a breaker’s daughter from Skerry, I was cutting hull plate at fourteen, and I know through my hands how much a body resists a tool. It would have taken less than opening a ration tin.</p>
+    <p>I took my grip. He let go.</p>
+    <p>“Have you eaten?”</p>
+    <p>“Sir?”</p>
+    <p>“Eat something. It’s a long drum.” He put the thumb in his mouth for a second, nodded to me, and went out the way he’d come. The catch in his left leg faded down the corridor.</p>
+    <p>I sat on the bench with the pike across my knees. I had come thirteen years and a great many lanes to kill that man, and I had just called him sir four times.</p>
+    <p>The reason I gave myself for letting him walk out was the picture. There is one image made of each Ascent, taken from the foot of the Stair with his back to the lens, and a copy hangs in every petition office on forty-one worlds. I had stood under one in the office on Skerry for most of a day with a numbered token going soft in my hand. I wanted my brother in that picture, and the only way to put him there was to change what it showed.</p>
+    <p>It was a good reason and I believed it. My hands had been steady before he came in, though, and now the stone rattled on the gilt.</p>
+    <p class="soon">The full story is coming soon.</p>
+  </div>
+</article>
+<div class="hall">
+  <img src="sovereign-ascendant-hall.jpg" width="1024" height="330" loading="lazy" alt="The hall from the foot of the stair: crimson banners on grey stone, guards with gold-tipped pikes on both sides, a tall window showing a planet, and the lit doorway at the top.">
+</div>
+<section class="after">
+  <h2>About this story</h2>
+  <p><em>The Sovereign Ascendant</em> was written to accompany the orchestral march of the same name by Bubba Zuckermusk. In the story the march is called the Tread.</p>
+  <p>There is more about Jonas Gloric on the <a href="author.html">author page</a>.</p>
+</section>
+<section class="also wrap">
+  <div>
+    <p class="eyebrow">Also by Jonas Gloric</p>
+    <h2>Echoes of the Hollow Star</h2>
+    <p class="blurb">A novella. A reimagining of <em>Metropolis</em> for the age where consciousness itself has become industrialized. In the Halcyon Ring, memory is currency and identity is a resource to be optimized.</p>
+    <div class="cta">
+      <a class="btn" href="echoes-of-the-hollow-star.html">Read two chapters</a>
+      <a href="https://a.co/d/7Gr0ZOR" target="_blank" rel="noopener noreferrer">Get it on Amazon</a>
+    </div>
+  </div>
+  <img src="echoes_of_the_hollow_star_cover.jpg" width="1024" height="1536" loading="lazy" alt="Cover of Echoes of the Hollow Star by Jonas Gloric.">
+</section>
+</main>
+<footer>
+  <em>The Sovereign Ascendant</em> &copy; 2026 Jonas Gloric. All rights reserved.
+</footer>
 </body>
 </html>
