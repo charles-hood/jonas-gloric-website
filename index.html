@@ -51,6 +51,11 @@ h1 { font: 500 clamp(2.6rem, 5.4vw, 4.4rem)/1.02 "Newsreader", Georgia, serif; l
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.75rem; background: var(--accent); color: #f3eee4; text-decoration: none; font-weight: 600; font-size: 1.05rem; border-radius: 2px; white-space: nowrap; }
 .btn:hover { background: #bd2733; }
 .btn:active { transform: translateY(1px); }
+.listen { border-top: 1px solid var(--rule); padding: 3rem 1.5rem; }
+.listen .col { max-width: 34rem; margin: 0 auto; }
+.listen h2 { font: 500 1.6rem/1.15 "Newsreader", Georgia, serif; letter-spacing: -0.02em; margin: 0 0 0.6rem; }
+.listen p { margin: 0 0 1.25rem; color: var(--muted); font-size: 1.05rem; line-height: 1.55; }
+.listen audio { width: 100%; height: 44px; display: block; color-scheme: dark; }
 .story { border-top: 1px solid var(--rule); padding: 5rem 1.5rem 4rem; }
 .story .col { max-width: 34rem; margin: 0 auto; }
 .story h2 { font: 500 2rem/1.1 "Newsreader", Georgia, serif; letter-spacing: -0.02em; margin: 0 0 0.4rem; text-align: center; }
@@ -108,6 +113,15 @@ footer { border-top: 1px solid var(--rule); padding: 2.5rem 1.5rem; text-align: 
     </div>
   </div>
 </header>
+<section class="listen" id="listen" aria-labelledby="listen-h">
+  <div class="col">
+    <h2 id="listen-h">Listen to the march</h2>
+    <p><em>The Sovereign Ascendant</em> by Bubba Zuckermusk, the orchestral piece this story was written for. 4 minutes 8 seconds.</p>
+    <audio controls preload="none" src="the-sovereign-ascendant-march.mp3">
+      <a href="the-sovereign-ascendant-march.mp3">Download the march (MP3)</a>
+    </audio>
+  </div>
+</section>
 <article class="story" id="story">
   <div class="col">
     <h2>The Sovereign Ascendant</h2>
@@ -141,7 +155,7 @@ footer { border-top: 1px solid var(--rule); padding: 2.5rem 1.5rem; text-align: 
 </div>
 <section class="after">
   <h2>About this story</h2>
-  <p><em>The Sovereign Ascendant</em> was written to accompany the orchestral march of the same name by Bubba Zuckermusk. In the story the march is called the Tread.</p>
+  <p><em>The Sovereign Ascendant</em> was written to accompany the orchestral march of the same name by Bubba Zuckermusk. In the story the march is called the Tread. You can <a href="#listen">listen to it</a> near the top of this page.</p>
   <p>There is more about Jonas Gloric on the <a href="author.html">author page</a>.</p>
 </section>
 <section class="also wrap">
